@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Platform",
+  "description": "Financial market summary, community trading ideas, technical analysis indicators, and live market charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-chart-up: #089981;
+  --color-chart-down: #F23645;
+  --color-border-subtle: #2A2E39;
+  --color-surface-card: #1E222D;
+  --color-surface-container: #1b1f2b;
+  --color-surface-container-low: #171b26;
+  --color-primary-container: #2962ff;
+  --color-text-muted: #B2B5BE;
+}
+
+body {
+  background-color: #131722;
+  color: #dfe2f2;
+}
