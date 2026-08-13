@@ -5,6 +5,7 @@ import { HeroSection } from './components/HeroSection';
 import { MarketSummary } from './components/MarketSummary';
 import { CommunityIdeas } from './components/CommunityIdeas';
 import { IndicatorsSection } from './components/IndicatorsSection';
+import { DisqusForum } from './components/DisqusForum';
 import { InteractiveChartModal } from './components/InteractiveChartModal';
 import { ProTerminalWorkspace } from './components/ProTerminalWorkspace';
 import { SearchModal } from './components/SearchModal';
@@ -67,6 +68,9 @@ export default function App() {
         <IndicatorsSection
           onSelectIndicator={(indicator) => setSelectedIndicator(indicator)}
         />
+
+        {/* Disqus Discussion Forum */}
+        <DisqusForum />
       </main>
 
       {/* Footer */}
